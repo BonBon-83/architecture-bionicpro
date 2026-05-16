@@ -47,7 +47,6 @@ async def get_report(user_id: str = Depends(verify_token)):
             username='default',
             password='password123'
         )
-
         #запрос к витрине,задача 3
         query = f"SELECT * FROM prothetic_reports WHERE user_id = '{user_id}' LIMIT 1"
         result = client.query(query)

@@ -91,7 +91,6 @@ def sync_data():
         print(f"Error: {e}")
         raise e
 
-
 # DAG 
 with DAG(
     dag_id='report_sync',
